@@ -104,6 +104,12 @@ Copy the example config and set `QF_SECRET_KEY` to a long random value (`python 
 cp .env.example .env
 ```
 
+In Windows PowerShell, use `Copy-Item`:
+
+```powershell
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
+```
+
 ```bash
 docker compose up --build
 ```
